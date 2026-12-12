@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pivot: Pathology Vision Ontology Text Alignment</title>
+  <meta name="description" content="Pivot adds pathology concepts to vision and language pretraining while preserving original captions. Explore the method, figures and zero-shot results.">
+  <meta name="theme-color" content="#003366">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="publication.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body id="top">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="external" viewBox="0 0 24 24"><path d="M5 19 19 5M6.5 5H19v12.5"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/></symbol>
+    <symbol id="cross" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+  </svg>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="wrap nav-layout">
+      <a class="brand" href="#top" aria-label="Pivot home"><img src="assets/mark.svg" width="26" height="26" alt="">Pivot</a>
+      <span class="venue">AAAI 2027</span>
+      <nav id="navigation" aria-label="Page sections">
+        <a href="#overview" aria-current="location">Overview</a>
+        <a href="#method">Method</a>
+        <a href="#results">Results</a>
+        <a href="#resources" hidden>Resources</a>
+      </nav>
+      <button id="menu" aria-expanded="false" aria-controls="navigation" aria-label="Toggle navigation"><span></span><span></span></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="overview blue" id="overview" aria-labelledby="paper-title">
+      <div class="hero wrap">
+        <div class="hero-text">
+          <p class="eyebrow">Computational pathology</p>
+          <h1 id="paper-title"><span>Pivot:</span> Pathology Vision<br>Ontology Text Alignment</h1>
+          <div id="byline" hidden></div>
+          <p class="lead">A pathology image often shows more than its caption describes. Pivot keeps the original caption, retrieves additional concepts from the image and uses them to train a vision and language model.</p>
+          <div class="actions">
+            <a href="#method">Explore the method <svg class="icon"><use href="#down"/></svg></a>
+            <a href="#results">View results <svg class="icon"><use href="#down"/></svg></a>
+          </div>
+        </div>
+        <figure class="illustration">
+          <div class="diagram">
+            <img src="assets/figures/tissue.png" alt="Histology patch from the introductory example" width="548" height="548" fetchpriority="high">
+            <svg viewBox="0 0 106 300" preserveAspectRatio="none" aria-hidden="true" fill="none" stroke-width="1.5">
+              <path stroke="white" d="M0 150h32V56h74"/>
+              <path stroke="var(--orange)" d="M0 150h32v79h32m0-44v88m0-88h42m-42 44h42m-42 44h42"/>
+              <path fill="white" d="M28 146h8v8h-8zM100 53h6v6h-6z"/>
+              <path fill="var(--orange)" d="M100 182h6v6h-6zM100 226h6v6h-6zM100 270h6v6h-6z"/>
+            </svg>
+            <dl class="labels">
+              <dt>Original caption</dt>
+              <dd>“ductal carcinoma”</dd>
+              <dt>Retrieved concepts</dt>
+              <dd>Glands</dd>
+              <dd>Necrosis</dd>
+              <dd>Atypia</dd>
+            </dl>
+          </div>
+          <figcaption><span>Fig. 1</span> One patch, one caption, three concepts.</figcaption>
+        </figure>
+      </div>
+    </section>
+    <section class="wrap section" id="method" aria-labelledby="method-title">
+      <div class="section-head">
+        <h2 id="method-title">Method</h2>
+        <div class="steps switch" role="group" aria-label="Method figure">
+          <button aria-pressed="true" aria-controls="step-1">Framework</button>
+          <button aria-pressed="false" aria-controls="step-2">Retrieval</button>
+          <button aria-pressed="false" aria-controls="step-3">Training targets</button>
+        </div>
+      </div>
+      <div class="explainer">
+        <figure class="paper-figure">
+          <a class="figure-link" href="assets/figures/framework.png" aria-label="Enlarge current figure">
+            <img id="figure-image" src="assets/figures/framework.png" width="2460" height="1000" alt="Pivot framework from the ontology bank through offline retrieval to training with three losses">
+          </a>
+          <figcaption>
+            <span id="figure-number">Fig. 2</span>
+            <span id="figure-caption">The original caption stays intact as Pivot adds text targets and links images that share concepts.</span>
+            <button id="open-figure" type="button" aria-label="Enlarge current figure"><svg class="icon"><use href="#expand"/></svg>Enlarge</button>
+          </figcaption>
+        </figure>
+        <div class="explanation" aria-live="polite">
+          <div id="step-1">
+            <h3>Beyond a single caption</h3>
+            <p>A diagnosis such as “ductal carcinoma” can leave out details about gland formation or nuclear atypia.</p>
+            <p>Pivot searches <strong>17,404 descriptions</strong> of <strong>4,208 OncoTree entries</strong> and selects three concepts per image. At each epoch it samples one description per concept.</p>
+            <p>The caption and descriptions enter the text encoder separately. The image encoder processes each patch once.</p>
+          </div>
+          <div id="step-2" hidden>
+            <h3>How concepts are selected</h3>
+            <p>PathGen-CLIP, CONCH and MUSK each score the image against every concept. Each encoder keeps the best match among that concept’s descriptions.</p>
+            <p>For each encoder and concept, a Beta CDF measures how high the score is relative to other training images. Pivot sums the three percentile scores and keeps the top three concepts.</p>
+            <p>Retrieval runs once before training.</p>
+          </div>
+          <div id="step-3" hidden>
+            <h3>Three training objectives</h3>
+            <p><strong>ITC</strong> pairs an image with its original caption.</p>
+            <p><strong>IOC</strong> pairs it with every description in the batch that matches its retrieved concepts. In the figure, images 1 and 2 both match descriptions B1 and B2.</p>
+            <p><strong>VOC</strong> brings distinct images closer if they share a retrieved concept. Image 3 has no match and skips this term.</p>
+            <p>All three losses have unit weight.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section id="results" class="blue" aria-labelledby="results-title">
+      <div class="wrap section">
+        <div class="section-head">
+          <h2 id="results-title">Results</h2>
+          <div class="selector switch" role="group" aria-label="Select comparison">
+            <button aria-pressed="true" data-view="matched">Matched training</button>
+            <button aria-pressed="false" data-view="scale">Nine tasks</button>
+            <button aria-pressed="false" data-view="efficiency">Data efficiency</button>
+          </div>
+        </div>
+        <div class="chart-head">
+          <h3 id="chart-title">Zero-shot classification</h3>
+          <div class="metric" role="group" aria-label="Select metric">
+            <button aria-pressed="true" data-metric="0">Weighted F1</button>
+            <button aria-pressed="false" data-metric="1">Balanced accuracy</button>
+          </div>
+        </div>
+        <p class="result-note" aria-live="polite" id="result-note">Pivot increases weighted F1 by 0.09 for Quilt-Net and 0.11 for KEP on average across three tasks.</p>
+        <div class="data-grid">
+          <div class="table-scroll" tabindex="0" role="region" aria-label="Task scores"></div>
+          <div class="plot-wrap">
+            <h4 id="plot-title">Average scores</h4>
+            <div id="plot" role="group" aria-labelledby="plot-title"></div>
+          </div>
+        </div>
+        <noscript>
+          <p>Pivot-H achieves 0.73 weighted F1 and 0.76 balanced accuracy over nine tasks. PivotP scores 0.67 on both metrics over three tasks using 223,169 public pairs.</p>
+        </noscript>
+      </div>
+    </section>
+    <section id="resources" class="wrap section resources" aria-labelledby="resources-title" hidden>
+      <div><div class="eyebrow">Publication</div><h2 id="resources-title">Resources</h2></div>
+      <div class="documents">
+        <a data-link="paper" hidden target="_blank" rel="noopener">Published article <svg class="icon"><use href="#external"/></svg></a>
+        <a data-link="code" hidden target="_blank" rel="noopener">Code <svg class="icon"><use href="#external"/></svg></a>
+        <a data-link="models" hidden target="_blank" rel="noopener">Models <svg class="icon"><use href="#external"/></svg></a>
+        <details id="citation" hidden><summary>Cite this paper</summary><pre></pre><button type="button" class="button outline">Copy BibTeX</button></details>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><a class="brand" href="#top"><img src="assets/mark.svg" width="22" height="22" alt="">Pivot</a><span>AAAI 2027</span><a href="#top">Back to top <svg class="icon"><use href="#down"/></svg></a></div></footer>
+  <dialog aria-labelledby="zoom-title">
+    <div class="dialog-head"><strong id="zoom-title"></strong><button id="zoom-size">Zoom in</button><button aria-label="Close figure" id="close"><svg class="icon"><use href="#cross"/></svg></button></div>
+    <div class="zoom-scroll" tabindex="0"><img alt=""></div>
+  </dialog>
+</body>
+</html>
