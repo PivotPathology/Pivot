@@ -1,0 +1,78 @@
+{
+  "0": {
+    "classnames": {
+      "nontumor skin chondral tissue": [
+        "nontumor skin chondral tissue"
+      ],
+      "nontumor skin dermis": [
+        "nontumor skin dermis"
+      ],
+      "nontumor skin eccrine sweat glands": [
+        "nontumor skin eccrine sweat glands"
+      ],
+      "nontumor skin elastosis": [
+        "nontumor skin elastosis"
+      ],
+      "nontumor skin epidermis": [
+        "nontumor skin epidermis"
+      ],
+      "nontumor skin hair follicle": [
+        "nontumor skin hair follicle"
+      ],
+      "nontumor skin muscle skeletal": [
+        "nontumor skin muscle skeletal"
+      ],
+      "nontumor skin necrosis": [
+        "nontumor skin necrosis"
+      ],
+      "nontumor skin nerves": [
+        "nontumor skin nerves"
+      ],
+      "nontumor skin sebaceous gland": [
+        "nontumor skin sebaceous gland"
+      ],
+      "nontumor skin subcutis": [
+        "nontumor skin subcutis"
+      ],
+      "nontumor skin vessel": [
+        "nontumor skin vessel"
+      ],
+      "tumor skin epithelial basal-cell carcinoma": [
+        "tumor skin epithelial basal-cell carcinoma"
+      ],
+      "tumor skin epithelial squamous-cell carcinoma": [
+        "tumor skin epithelial squamous-cell carcinoma"
+      ],
+      "tumor skin malignant melanoma": [
+        "tumor skin malignant melanoma"
+      ],
+      "tumor skin naevus": [
+        "tumor skin naevus"
+      ]
+    },
+    "templates": [
+      "CLASSNAME.",
+      "a photomicrograph showing CLASSNAME.",
+      "a photomicrograph of CLASSNAME.",
+      "an image of CLASSNAME.",
+      "an image showing CLASSNAME.",
+      "an example of CLASSNAME.",
+      "CLASSNAME is shown.",
+      "this is CLASSNAME.",
+      "there is CLASSNAME.",
+      "a histopathological image showing CLASSNAME.",
+      "a histopathological image of CLASSNAME.",
+      "a histopathological photograph of CLASSNAME.",
+      "a histopathological photograph showing CLASSNAME.",
+      "shows CLASSNAME.",
+      "presence of CLASSNAME.",
+      "CLASSNAME is present.",
+      "an H&E stained image of CLASSNAME.",
+      "an H&E stained image showing CLASSNAME.",
+      "an H&E image showing CLASSNAME.",
+      "an H&E image of CLASSNAME.",
+      "CLASSNAME, H&E stain.",
+      "CLASSNAME, H&E."
+    ]
+  }
+}

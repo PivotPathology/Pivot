@@ -1,0 +1,33 @@
+{
+  "models": {
+    "kep-vit-b-16": {
+      "checkpoint": "${PIVOT_KEP_B16_CHECKPOINT}"
+    },
+    "open-clip-vit-s-16": {
+      "checkpoint": "${PIVOT_VITS16_CHECKPOINT}",
+      "open_clip_config_path": "${PIVOT_OPEN_CLIP_CONFIG_DIR}"
+    },
+    "keep": {
+      "checkpoint": "${PIVOT_KEEP_MODEL_DIR}"
+    },
+    "phenolip": {
+      "checkpoint": "${PIVOT_PHENOLIP_MODEL_DIR}",
+      "text_model_path": "${PIVOT_BIOMEDBERT_DIR}"
+    },
+    "musk": {
+      "model_source": "hf_hub:xiangjx/musk",
+      "tokenizer_path": "${PIVOT_MUSK_TOKENIZER}"
+    },
+    "cpath_clip": {
+      "repository_path": "${PIVOT_CPATH_REPO}",
+      "open_clip_config_path": "${PIVOT_CPATH_CONFIG}",
+      "checkpoint": "${PIVOT_CPATH_CHECKPOINT}",
+      "tokenizer_path": "${PIVOT_CPATH_TOKENIZER}"
+    },
+    "mrplip": {
+      "repository_path": "${PIVOT_MRPLIP_REPO}",
+      "dino_checkpoint": "${PIVOT_MRPLIP_DINO_CHECKPOINT}",
+      "text_checkpoint": "${PIVOT_MRPLIP_TEXT_CHECKPOINT}"
+    }
+  }
+}

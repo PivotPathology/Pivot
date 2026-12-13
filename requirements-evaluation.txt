@@ -1,0 +1,11 @@
+h5py
+numpy
+openslide-python
+pandas
+scikit-learn
+scipy
+transformers
+tqdm
+
+# CONCH and MUSK are external research packages. Install the exact revisions
+# required by the selected evaluator as documented in evaluation/README.md.

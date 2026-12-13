@@ -1,0 +1,16 @@
+torch>=2.0
+torchvision
+webdataset>=0.2.5
+regex
+ftfy
+tqdm
+pandas
+braceexpand
+huggingface_hub
+transformers
+timm>=0.9.8
+fsspec
+scipy
+wids
+scikit-learn
+tensorboard

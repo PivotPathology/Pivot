@@ -1,0 +1,13 @@
+torch>=2.0
+torchvision
+numpy
+pandas
+h5py
+regex
+ftfy
+tqdm
+huggingface_hub
+sentencepiece
+protobuf
+timm
+scipy

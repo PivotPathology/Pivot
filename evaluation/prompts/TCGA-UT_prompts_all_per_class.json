@@ -1,0 +1,254 @@
+{
+    "0": {
+        "classnames": {
+    "Prostate_adenocarcinoma": [
+        "prostate adenocarcinoma",
+        "adenocarcinoma of the prostate",
+        "prostate cancer adenocarcinoma",
+        "prostate adenocarcinoma tissue",
+        "prostatic adenocarcinoma"
+    ],
+    "Kidney_renal_papillary_cell_carcinoma": [
+        "kidney renal papillary cell carcinoma",
+        "renal papillary cell carcinoma",
+        "papillary renal cell carcinoma",
+        "renal papillary cell carcinoma tissue",
+        "renal papillary cell adenocarcinoma"
+    ],
+    "Ovarian_serous_cystadenocarcinoma": [
+        "ovarian serous cystadenocarcinoma",
+        "serous ovarian cystadenocarcinoma",
+        "ovarian carcinoma serous type",
+        "ovarian serous adenocarcinoma tissue",
+        "ovary serous cystadenocarcinoma"
+    ],
+    "Liver_hepatocellular_carcinoma": [
+        "liver hepatocellular carcinoma",
+        "hepatocellular carcinoma",
+        "liver cell carcinoma",
+        "hepatocellular carcinoma tissue",
+        "hepatic carcinoma"
+    ],
+    "Lung_squamous_cell_carcinoma": [
+        "lung squamous cell carcinoma",
+        "pulmonary squamous cell carcinoma",
+        "squamous cell carcinoma of lung",
+        "lung squamous carcinoma tissue",
+        "bronchogenic squamous carcinoma"
+    ],
+    "Rectum_adenocarcinoma": [
+        "rectum adenocarcinoma",
+        "rectal adenocarcinoma",
+        "adenocarcinoma of rectum",
+        "rectum adenocarcinoma tissue",
+        "colorectal rectal adenocarcinoma"
+    ],
+    "Kidney_renal_clear_cell_carcinoma": [
+        "kidney renal clear cell carcinoma",
+        "renal clear cell carcinoma",
+        "clear cell renal carcinoma",
+        "renal clear cell carcinoma tissue",
+        "renal cell carcinoma clear cell type"
+    ],
+    "Testicular_Germ_Cell_Tumors": [
+        "testicular germ cell tumors",
+        "germ cell tumor of testis",
+        "testicular germ cell neoplasm",
+        "testicular germ cell tumor tissue",
+        "germ cell carcinoma of testis"
+    ],
+    "Glioblastoma_multiforme": [
+        "glioblastoma multiforme",
+        "gbm",
+        "glioblastoma",
+        "glioblastoma multiforme tissue",
+        "grade iv glioblastoma"
+    ],
+    "Head_and_Neck_squamous_cell_carcinoma": [
+        "head and neck squamous cell carcinoma",
+        "hnsc",
+        "squamous cell carcinoma of head and neck",
+        "head neck squamous carcinoma tissue",
+        "oropharyngeal squamous carcinoma"
+    ],
+    "Skin_Cutaneous_Melanoma": [
+        "skin cutaneous melanoma",
+        "cutaneous melanoma",
+        "skin melanoma",
+        "cutaneous melanoma tissue",
+        "melanoma of the skin"
+    ],
+    "Kidney_Chromophobe": [
+        "kidney chromophobe",
+        "chromophobe renal cell carcinoma",
+        "renal chromophobe carcinoma",
+        "chromophobe carcinoma of kidney tissue",
+        "renal cell carcinoma chromophobe type"
+    ],
+    "Stomach_adenocarcinoma": [
+        "stomach adenocarcinoma",
+        "gastric adenocarcinoma",
+        "adenocarcinoma of stomach",
+        "gastric carcinoma tissue",
+        "stomach carcinoma adenocarcinoma type"
+    ],
+    "Sarcoma": [
+        "sarcoma",
+        "soft tissue sarcoma",
+        "sarcoma tumor",
+        "sarcoma tissue",
+        "malignant sarcoma"
+    ],
+    "Thyroid_carcinoma": [
+        "thyroid carcinoma",
+        "thyroid cancer",
+        "thyroid adenocarcinoma",
+        "thyroid carcinoma tissue",
+        "carcinoma of thyroid gland"
+    ],
+    "Brain_Lower_Grade_Glioma": [
+        "brain lower grade glioma",
+        "low grade glioma",
+        "lg glioma",
+        "brain low grade glioma tissue",
+        "grade ii or iii glioma"
+    ],
+    "Pancreatic_adenocarcinoma": [
+        "pancreatic adenocarcinoma",
+        "adenocarcinoma of pancreas",
+        "pancreas adenocarcinoma",
+        "pancreatic adenocarcinoma tissue",
+        "ductal adenocarcinoma of pancreas"
+    ],
+    "Uveal_Melanoma": [
+        "uveal melanoma",
+        "ocular uveal melanoma",
+        "melanoma of the uvea",
+        "uveal melanoma tissue",
+        "eye uveal melanoma"
+    ],
+    "Uterine_Corpus_Endometrial_Carcinoma": [
+        "uterine corpus endometrial carcinoma",
+        "endometrial carcinoma",
+        "endometrial cancer",
+        "endometrial carcinoma tissue",
+        "uterine endometrial carcinoma"
+    ],
+    "Mesothelioma": [
+        "mesothelioma",
+        "malignant mesothelioma",
+        "pleural mesothelioma",
+        "mesothelioma tissue",
+        "peritoneal mesothelioma"
+    ],
+    "Esophageal_carcinoma": [
+        "esophageal carcinoma",
+        "esophageal cancer",
+        "carcinoma of esophagus",
+        "esophageal carcinoma tissue",
+        "malignant esophageal carcinoma"
+    ],
+    "Cervical_squamous_cell_carcinoma_and_endocervical_adenocarcinoma": [
+        "cervical squamous cell carcinoma and endocervical adenocarcinoma",
+        "cervical squamous carcinoma and endocervical adenocarcinoma",
+        "cervical carcinoma squamous and endocervical type",
+        "cervical squamous and endocervical carcinoma tissue",
+        "cervical cancer squamous and glandular mixed"
+    ],
+    "Thymoma": [
+        "thymoma",
+        "malignant thymoma",
+        "thymic tumor",
+        "thymoma tissue",
+        "tumor of thymus gland"
+    ],
+    "Uterine_Carcinosarcoma": [
+        "uterine carcinosarcoma",
+        "carcinosarcoma of uterus",
+        "uterine malignant mixed tumor",
+        "uterine carcinosarcoma tissue",
+        "malignant mixed mullerian tumor"
+    ],
+    "Breast_invasive_carcinoma": [
+        "breast invasive carcinoma",
+        "invasive breast carcinoma",
+        "breast cancer invasive type",
+        "breast invasive carcinoma tissue",
+        "invasive carcinoma of breast"
+    ],
+    "Colon_adenocarcinoma": [
+        "colon adenocarcinoma",
+        "colorectal adenocarcinoma",
+        "adenocarcinoma of colon",
+        "colon adenocarcinoma tissue",
+        "colon carcinoma adenocarcinoma type"
+    ],
+    "Bladder_Urothelial_Carcinoma": [
+        "bladder urothelial carcinoma",
+        "urothelial carcinoma of bladder",
+        "bladder carcinoma urothelial type",
+        "bladder urothelial carcinoma tissue",
+        "transitional cell carcinoma of bladder"
+    ],
+    "Pheochromocytoma_and_Paraganglioma": [
+        "pheochromocytoma and paraganglioma",
+        "paraganglioma and pheochromocytoma",
+        "pheochromocytoma paraganglioma tumor",
+        "pheochromocytoma and paraganglioma tissue",
+        "ppgl tumor"
+    ],
+    "Cholangiocarcinoma": [
+        "cholangiocarcinoma",
+        "bile duct carcinoma",
+        "carcinoma of bile ducts",
+        "cholangiocarcinoma tissue",
+        "intrahepatic cholangiocarcinoma"
+    ],
+    "Adrenocortical_carcinoma": [
+        "adrenocortical carcinoma",
+        "carcinoma of adrenal cortex",
+        "adrenal cortex carcinoma",
+        "adrenocortical carcinoma tissue",
+        "adrenal cortical carcinoma"
+    ],
+    "Lymphoid_Neoplasm_Diffuse_Large_B-cell_Lymphoma": [
+        "lymphoid neoplasm diffuse large b-cell lymphoma",
+        "dlbcl",
+        "diffuse large b cell lymphoma",
+        "b cell lymphoma diffuse large tissue",
+        "lymphoma diffuse large b cell type"
+    ],
+    "Lung_adenocarcinoma": [
+        "lung adenocarcinoma",
+        "pulmonary adenocarcinoma",
+        "adenocarcinoma of lung",
+        "lung adenocarcinoma tissue",
+        "bronchogenic adenocarcinoma"
+    ]
+},
+    "templates": [
+            "CLASSNAME.",
+            "a photomicrograph showing CLASSNAME.",
+            "a photomicrograph of CLASSNAME.",
+            "an image of CLASSNAME.",
+            "an image showing CLASSNAME.",
+            "an example of CLASSNAME.",
+            "CLASSNAME is shown.",
+            "this is CLASSNAME.",
+            "there is CLASSNAME.",
+            "a histopathological image showing CLASSNAME.",
+            "a histopathological image of CLASSNAME.",
+            "a histopathological photograph of CLASSNAME.",
+            "a histopathological photograph showing CLASSNAME.",
+            "shows CLASSNAME.",
+            "presence of CLASSNAME.",
+            "CLASSNAME is present.",
+            "an H&E stained image of CLASSNAME.",
+            "an H&E stained image showing CLASSNAME.",
+            "an H&E image showing CLASSNAME.",
+            "an H&E image of CLASSNAME.",
+            "CLASSNAME, H&E stain.",
+            "CLASSNAME, H&E."
+        ]
+    }
+}

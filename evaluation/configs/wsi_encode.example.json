@@ -1,0 +1,7 @@
+{
+  "tasks": {
+    "COAD": {"task_csv": "${PIVOT_WSI_ROOT}/tasks/tcga_coadread_regions.csv"},
+    "RCC": {"task_csv": "${PIVOT_WSI_ROOT}/tasks/tcga_rcc_regions.csv"},
+    "BRCA": {"task_csv": "${PIVOT_WSI_ROOT}/tasks/tcga_brca_regions.csv"}
+  }
+}

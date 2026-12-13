@@ -1,0 +1,23 @@
+{
+  "tasks": {
+    "CRC-100K": {"data_source": "${PIVOT_DATA_ROOT}/CRC-100K/CRC-VAL-HE-7K"},
+    "SICAP": {"data_source": "${PIVOT_DATA_ROOT}/SICAPv2/sicap_test"},
+    "WSSS4LUAD": {"data_source": "${PIVOT_DATA_ROOT}/WSSS4LUAD/test"},
+    "BACH": {"data_source": "${PIVOT_DATA_ROOT}/BACH"},
+    "CRC-MSI": {"data_source": "${PIVOT_DATA_ROOT}/CRC-MSI"},
+    "LC25000": {"data_source": "${PIVOT_DATA_ROOT}/LC25000"},
+    "MHIST": {"data_source": "${PIVOT_DATA_ROOT}/MHIST"},
+    "PanNuke": {"data_source": "${PIVOT_DATA_ROOT}/PanNuke"},
+    "RenalCell": {"data_source": "${PIVOT_DATA_ROOT}/RenalCell"},
+    "SkinCancer": {"data_source": "${PIVOT_DATA_ROOT}/SkinCancer"},
+    "TCGA-TILs": {"data_source": "${PIVOT_DATA_ROOT}/TCGA-TILs"},
+    "Databiox": {"data_source": "${PIVOT_DATA_ROOT}/Databiox"},
+    "Osteo": {"data_source": "${PIVOT_DATA_ROOT}/Osteo"},
+    "PatchCamelyon": {"data_source": "${PIVOT_DATA_ROOT}/PatchCamelyon"},
+    "UNITOPath": {"data_source": "${PIVOT_DATA_ROOT}/UNITOPath"},
+    "TCGA-UT": {"data_source": "${PIVOT_DATA_ROOT}/TCGA-UT"},
+    "OSCC": {"data_source": "${PIVOT_DATA_ROOT}/OSCC"},
+    "ColonPath": {"data_source": "${PIVOT_DATA_ROOT}/ColonPath"},
+    "BRACS": {"data_source": "${PIVOT_DATA_ROOT}/BRACS/test"}
+  }
+}

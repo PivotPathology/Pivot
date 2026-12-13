@@ -1,0 +1,13 @@
+{
+  "tasks": {
+    "CRC-100K": {"data_source": "${PIVOT_DATA_ROOT}/CRC-100K/CRC-VAL-HE-7K", "prompt_file": "../prompts/crc100k_prompts_all_per_class.json"},
+    "SICAP": {"data_source": "${PIVOT_DATA_ROOT}/SICAPv2/sicap_test", "prompt_file": "../prompts/sicap_prompts_all_per_class.json"},
+    "WSSS4LUAD": {"data_source": "${PIVOT_DATA_ROOT}/WSSS4LUAD/test", "prompt_file": "../prompts/wsss4luad_prompts_all_per_class.json"},
+    "BACH": {"data_source": "${PIVOT_DATA_ROOT}/BACH", "prompt_file": "../prompts/bach_prompts_all_per_class.json"},
+    "CRC-MSI": {"data_source": "${PIVOT_DATA_ROOT}/CRC-MSI", "prompt_file": "../prompts/CRC-MSI_prompts_all_per_class.json"},
+    "LC25000": {"data_source": "${PIVOT_DATA_ROOT}/LC25000", "prompt_file": "../prompts/LC25000_prompts_all_per_class.json"},
+    "PanNuke": {"data_source": "${PIVOT_DATA_ROOT}/PanNuke", "prompt_file": "../prompts/pannuke_prompts_all_per_class.json"},
+    "RenalCell": {"data_source": "${PIVOT_DATA_ROOT}/RenalCell", "prompt_file": "../prompts/RenalCell_prompts_all_per_class.json"},
+    "SkinCancer": {"data_source": "${PIVOT_DATA_ROOT}/SkinCancer", "prompt_file": "../prompts/SkinCancer_prompts_all_per_class.json"}
+  }
+}

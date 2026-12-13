@@ -1,0 +1,22 @@
+{
+  "tasks": {
+    "COAD": {
+      "data_source": "${PIVOT_WSI_FEATURE_ROOT}/COAD",
+      "prompt_file": "../prompts/COAD_prompts_all_per_class.json",
+      "csv_file": "${PIVOT_WSI_ROOT}/tasks/tcga_coadread_regions.csv",
+      "label_map": {"Colon Adenocarcinoma": 0, "Rectum Adenocarcinoma": 1}
+    },
+    "RCC": {
+      "data_source": "${PIVOT_WSI_FEATURE_ROOT}/RCC",
+      "prompt_file": "../prompts/RCC_prompts_all_per_class.json",
+      "csv_file": "${PIVOT_WSI_ROOT}/tasks/tcga_rcc_regions.csv",
+      "label_map": {"Clear Cell Renal Cell Carcinoma": 0, "Papillary Renal Cell Carcinoma": 1, "Chromophobe Renal Cell Carcinoma": 2}
+    },
+    "BRCA": {
+      "data_source": "${PIVOT_WSI_FEATURE_ROOT}/BRCA",
+      "prompt_file": "../prompts/BRCA_prompts_all_per_class.json",
+      "csv_file": "${PIVOT_WSI_ROOT}/tasks/tcga_brca_regions.csv",
+      "label_map": {"Low risk of recurrence": 0, "High risk of recurrence": 1}
+    }
+  }
+}

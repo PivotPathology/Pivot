@@ -1,0 +1,51 @@
+{
+  "0": {
+    "classnames": {
+      "non-tumor": [
+          "non-tumor",
+          "non tumor",
+          "normal tissue",
+          "benign tissue",
+          "non cancerous tissue"
+      ],
+      "non-viable necrotic osteosarcoma tumor": [
+          "non-viable necrotic osteosarcoma tumor",
+          "necrotic osteosarcoma non viable",
+          "osteosarcoma necrosis non viable tumor",
+          "dead necrotic osteosarcoma tissue",
+          "nonviable osteosarcoma necrotic tumor"
+      ],
+      "viable osteosarcoma tumor": [
+          "viable osteosarcoma tumor",
+          "active osteosarcoma tumor",
+          "living osteosarcoma tissue",
+          "osteosarcoma viable tumor",
+          "osteosarcoma with viable cells"
+      ]
+    },
+    "templates": [
+      "CLASSNAME.",
+      "a photomicrograph showing CLASSNAME.",
+      "a photomicrograph of CLASSNAME.",
+      "an image of CLASSNAME.",
+      "an image showing CLASSNAME.",
+      "an example of CLASSNAME.",
+      "CLASSNAME is shown.",
+      "this is CLASSNAME.",
+      "there is CLASSNAME.",
+      "a histopathological image showing CLASSNAME.",
+      "a histopathological image of CLASSNAME.",
+      "a histopathological photograph of CLASSNAME.",
+      "a histopathological photograph showing CLASSNAME.",
+      "shows CLASSNAME.",
+      "presence of CLASSNAME.",
+      "CLASSNAME is present.",
+      "an H&E stained image of CLASSNAME.",
+      "an H&E stained image showing CLASSNAME.",
+      "an H&E image showing CLASSNAME.",
+      "an H&E image of CLASSNAME.",
+      "CLASSNAME, H&E stain.",
+      "CLASSNAME, H&E."
+    ]
+  }
+}
